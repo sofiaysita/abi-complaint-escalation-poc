@@ -1,25 +1,15 @@
 # Handoff status
 
-## Complete for score reproduction
+## Available and verified
 
-- Raw 553-case audits for base Qwen, epoch-1 and epoch-2 adapters, and GPT-5.2.
-- Recorded prompts, identifiers, input/model/adapter fingerprints, and settings in manifests/configuration.
-- Standard-library analysis verifier; generated comparison and uncertainty intervals.
-- Revised management report, evidence index, selected course source documents and historical records.
+- All four final 553-case configurations retain complete audited results and offline score reproduction.
+- Original NYU training, prompt and few-shot records, 0.5B experiment records, final training log and configuration, and job-342 historical evidence are now bundled under `evidence/original_nyu/`.
+- Original final training source matches the recorded training-script SHA-256 exactly.
+- Final service source and its creation script are now included. This establishes source availability, not fresh execution verification.
+- Partial node constraints are included, but are not a full environment lockfile.
 
-## Still collect from NYU / Windows before claiming full execution reproducibility
+## Remaining
 
-| Item | Original location / action |
-|---|---|
-| Full final training-run directory | NYU `~/qwen32_lora_training/run_20261202T163443087478Z/`; collect config, 29-case audits/summary, training_selection, logs; adapter kept separately |
-| Epoch-1 and final adapter | Same directory `adapter_epoch_1/` and `adapter/`; base model location is recorded in manifests. Use approved private storage or a documented transfer, not ordinary Git for base weights |
-| Training helper | `~/qwen32_validation.py`; required instructions import |
-| Evaluation runners | `~/evaluate_qwen32_553.py`, `~/evaluate_qwen32_epoch1_553.py`, plus Slurm submission commands/logs |
-| Final trained-service script | Recover actual script used for job 454; do not substitute an earlier smoke-test loader |
-| Final app | Windows final `app.py`, `model_client.py`, `index.html`; collect from the version used in the successful trained-model demo |
-| OpenAI runner | Windows Downloads `evaluate_openai_553.py` and `test_openai_abi.py`; inspect for credentials before committing |
-| Exact environment | Capture package versions and node-specific interpreter/PYTHONPATH configuration; original environments differed by node |
-| Original early experiment audits | Prompt, few-shot, small-model, validator, and held-out run evidence referenced in the report |
-| Team gate ratification | Confirm recommendation, names, responsibilities, and reviewed document version |
+See `EVIDENCE_UPDATE.md`: final app; imported helpers; original evaluation runners; launch scripts; full node-specific environment; adapter access; authorized datasets/base model; economics workbook corrections; team recommendation ratification.
 
-Do not commit API keys, authentication tokens, passwords, or the employee SQLite database. Do not run training just to verify this evidence repository. A private repository URL alone does not guarantee the reviewer can run the 32B model without NYU resources.
+Do not commit credentials or employee SQLite records. The package reproduces scores offline but does not yet provide a complete fresh-machine training/serving handoff.

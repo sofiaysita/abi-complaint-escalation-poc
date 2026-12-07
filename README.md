@@ -42,3 +42,7 @@ Use a **private repository** for the course submission. Raw source complaint CSV
 ## Team
 
 Sofia Ysita, Say Kwon, Siming Wu. Final gate ratification and execution owners require team confirmation. AI assisted coding, analysis, and writing; verification and limitations are described in the report.
+
+## December 7 update
+
+68 original NYU files added with verified collection fingerprints. Read `EVIDENCE_UPDATE.md` for corrected collection status and remaining gaps. The management report remains the December 4 draft.

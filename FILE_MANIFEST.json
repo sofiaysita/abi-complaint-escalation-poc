@@ -1,5 +1,5 @@
 {
-  "scope": "Bundled source and evidence; excludes this manifest and regenerable analysis outputs.",
+  "scope": "Bundled files except this manifest and regenerable analysis outputs",
   "files": [
     {
       "path": ".gitignore",
@@ -7,7 +7,11 @@
     },
     {
       "path": "EVIDENCE_INDEX.md",
-      "sha256": "1d9c6bbc6e7dc077aa861e980d6b538594dc177d4bf4e59fb67d4809128a0351"
+      "sha256": "8781e89b50236311b9b33ee1ea6eadb8243d71e0dc71ec3b70022c990c6e118c"
+    },
+    {
+      "path": "EVIDENCE_UPDATE.md",
+      "sha256": "34294f5e4954e9ecddebe8c75c20f077af3c57d0f5c5cf144b606914411346b4"
     },
     {
       "path": "GITHUB_SETUP.md",
@@ -15,11 +19,11 @@
     },
     {
       "path": "HANDOFF_STATUS.md",
-      "sha256": "fc553da37b855fc04f907d96d783cd51b9c5869e022f940125b11b325afb4eea"
+      "sha256": "98e0e8c5c4ed094b91f848a96ed9db534cba186b60256de869b3b491fe0174cd"
     },
     {
       "path": "README.md",
-      "sha256": "e52588f8a5e22b3e9a3c4e8ad100371db0e15edf9ae47184e51061c75be6b761"
+      "sha256": "af5495cad92beff2097d8169ee31bba294bbfd5d677941c172d70cc4f43b0468"
     },
     {
       "path": "course_reference/Data_Briefing.docx",
@@ -76,6 +80,282 @@
     {
       "path": "evidence/openai/summary.json",
       "sha256": "f91245d58085d7ee8e68180ea1db479d3de4651250b22864cdbf6ac007327078"
+    },
+    {
+      "path": "evidence/original_nyu/COLLECTION_MANIFEST.json",
+      "sha256": "e3beb9f8506e55a39735ab4c07ef366027f815a8ed53d7571350736784d961bb"
+    },
+    {
+      "path": "evidence/original_nyu/assignment9/workshop9-heldout-342.log",
+      "sha256": "574647871e65e256710a9b8b3367fd3e60bd4eae4f4d8d096d9e604f16c0d0f4"
+    },
+    {
+      "path": "evidence/original_nyu/assignment9/workshop9_heldout_evidence/audit_20261111T202200Z_3d7d8ea4.jsonl",
+      "sha256": "9cf9f99c1421ce166b7db8105f9339a9ba8ce6eac2aa0e163b1b6b6861403c1e"
+    },
+    {
+      "path": "evidence/original_nyu/assignment9/workshop9_heldout_evidence/summary_20261111T202200Z_3d7d8ea4.json",
+      "sha256": "3198300d7319cba60a40a265a0e6cd02e2052c240a565eeee772d2480dacfe4f"
+    },
+    {
+      "path": "evidence/original_nyu/base-161.log",
+      "sha256": "623b66d6b8072b748f7bfe14898416683485c1abeaf94da426442d5d1287ce81"
+    },
+    {
+      "path": "evidence/original_nyu/create_trained_service.py",
+      "sha256": "bf20c115d263d3665c2f09d0e3f256d5574978e348beaa7d3f3f032cb2ad9af9"
+    },
+    {
+      "path": "evidence/original_nyu/lora-160.log",
+      "sha256": "3b4597fe01f2670264568b6e60fbd41865b5d7133458b95b3dbdd92a12c32612"
+    },
+    {
+      "path": "evidence/original_nyu/lora_escalation_adapter/adapter_config.json",
+      "sha256": "657727ddfe31465fd2cfac76fed63da0c1459591d75ae9917b0522df25189383"
+    },
+    {
+      "path": "evidence/original_nyu/lora_experiment.py",
+      "sha256": "4aa842305af1ea642f4b498eb79097647b6373d66b2cc80fd88434cd766573fc"
+    },
+    {
+      "path": "evidence/original_nyu/lora_experiment_dec01/corrected_split/split_manifest.json",
+      "sha256": "fa52b68297adf2e2cf0f3db23b6adae0f197ef5046f41df1b146453f418c9668"
+    },
+    {
+      "path": "evidence/original_nyu/lora_experiment_dec01/qwen32_comparison/audit_20261201T180356Z_36c8176d.jsonl",
+      "sha256": "7c00d015270f1733b0270fdfe618abebfb3704b4f4e52c61cf4d517b13a2e018"
+    },
+    {
+      "path": "evidence/original_nyu/lora_experiment_dec01/qwen32_comparison/summary_20261201T180356Z_36c8176d.json",
+      "sha256": "a58ddd9630d929b1ad707ab570313ff118f8bde5fcc10c68c4a8aca668e50a43"
+    },
+    {
+      "path": "evidence/original_nyu/lora_experiment_dec01/run_20261201T175855762319Z/adapter/adapter_config.json",
+      "sha256": "657727ddfe31465fd2cfac76fed63da0c1459591d75ae9917b0522df25189383"
+    },
+    {
+      "path": "evidence/original_nyu/lora_experiment_dec01/run_20261201T175855762319Z/adapter/tokenizer.json",
+      "sha256": "3fd169731d2cbde95e10bf356d66d5997fd885dd8dbb6fb4684da3f23b2585d8"
+    },
+    {
+      "path": "evidence/original_nyu/lora_experiment_dec01/run_20261201T175855762319Z/adapter/tokenizer_config.json",
+      "sha256": "c4f4c62b741ab2940841480f9942f378d7d3878d47c2babb862af7381c59b952"
+    },
+    {
+      "path": "evidence/original_nyu/lora_experiment_dec01/run_20261201T175855762319Z/after_audit.jsonl",
+      "sha256": "340b4cf009cab38e6cf10402b977e8ee144fd3b96de24c998dd5844d52036772"
+    },
+    {
+      "path": "evidence/original_nyu/lora_experiment_dec01/run_20261201T175855762319Z/before_audit.jsonl",
+      "sha256": "c1b2776b3f170b5a7fe9549c705aea6718187f10a021673f64d55afe735bb73e"
+    },
+    {
+      "path": "evidence/original_nyu/lora_experiment_dec01/run_20261201T175855762319Z/before_summary.json",
+      "sha256": "6d58af1902b5cb745b3f426a7073de59e1f00eff200542930f7c9561168e628b"
+    },
+    {
+      "path": "evidence/original_nyu/lora_experiment_dec01/run_20261201T175855762319Z/config.json",
+      "sha256": "a863cfa61bb5b4e1fba564f7aabcb36adda06ebef2d15bd36e485587e79d7bf8"
+    },
+    {
+      "path": "evidence/original_nyu/lora_experiment_dec01/run_20261201T175855762319Z/summary.json",
+      "sha256": "0bfc24abb6463ae862c912799165faafc360bb0796a383b502a77dec46acf7ed"
+    },
+    {
+      "path": "evidence/original_nyu/lora_experiment_dec01/run_20261201T175855762319Z/training_selection.json",
+      "sha256": "1b95c3e115ade486b2c1a2a3271f897b005a5b7d790a37d0e634dfcb8033d16f"
+    },
+    {
+      "path": "evidence/original_nyu/lora_experiment_dec01/train-427.log",
+      "sha256": "590d99e21cf0cbbda235dd83360cb00672b716e22c7907c76866ce873cbae2f0"
+    },
+    {
+      "path": "evidence/original_nyu/lora_experiment_dec01/train_lora.py",
+      "sha256": "fc8d8df86487595b1be5720beea8e241559b8816a6a566bf6191dd7875658de1"
+    },
+    {
+      "path": "evidence/original_nyu/qwen32-training-453.log",
+      "sha256": "0136f722f1a2d445f78b00dd20a447854be750085b11d3c6dbe34853d715a54f"
+    },
+    {
+      "path": "evidence/original_nyu/qwen32_553_evaluation/run_20261203T171154379567Z/after_audit.jsonl",
+      "sha256": "fad7d181b4de0865a6b1fd0dec9202c83ea691429a434888d964a90544ae9786"
+    },
+    {
+      "path": "evidence/original_nyu/qwen32_553_evaluation/run_20261203T171154379567Z/after_summary.json",
+      "sha256": "7934d32a4ac444a0f6f8a507f66a0cba04fef37fdfa19f55de8b54c2849d4e25"
+    },
+    {
+      "path": "evidence/original_nyu/qwen32_553_evaluation/run_20261203T171154379567Z/before_audit.jsonl",
+      "sha256": "c0563666a742e4cee77219c3b78521a6d586fe786419056cc5b161f66d705bfc"
+    },
+    {
+      "path": "evidence/original_nyu/qwen32_553_evaluation/run_20261203T171154379567Z/before_summary.json",
+      "sha256": "4be40ae00aed4b8ef26e1c6ad38c801537cbb60722b39a8cf77fb57e3eecd55a"
+    },
+    {
+      "path": "evidence/original_nyu/qwen32_553_evaluation/run_20261203T171154379567Z/manifest.json",
+      "sha256": "c3d9d9d58c6b2399dd63db5c23b3675cabb2cd8632aa8b382d092b057f743cda"
+    },
+    {
+      "path": "evidence/original_nyu/qwen32_553_evaluation/run_20261203T171154379567Z/summary.json",
+      "sha256": "36e9837712649e9fb745b09e9b676c06bc3e738ab0bcff8fe95bf305b1b51d1d"
+    },
+    {
+      "path": "evidence/original_nyu/qwen32_epoch1_553_evaluation/run_20261203T181122218847Z/after_audit.jsonl",
+      "sha256": "4c797acbc5a54ec17ff600f950ce6ba2b1bcbf71a874c748b4a6fa0ecfaccd0a"
+    },
+    {
+      "path": "evidence/original_nyu/qwen32_epoch1_553_evaluation/run_20261203T181122218847Z/after_summary.json",
+      "sha256": "14921d3155f3dfe038e8f68fcee7b1fb1299b083f02b6364202f5bfc83f07ebd"
+    },
+    {
+      "path": "evidence/original_nyu/qwen32_epoch1_553_evaluation/run_20261203T181122218847Z/manifest.json",
+      "sha256": "149a6b7e2f37305623e120d066a875037007d1d29a85239fcc9ca74156bedc99"
+    },
+    {
+      "path": "evidence/original_nyu/qwen32_epoch1_553_evaluation/run_20261203T181122218847Z/summary.json",
+      "sha256": "b5ea5b27efba8a7f0383e2a80d4eaed16dba258bfbc3120ab5177ba033f2554d"
+    },
+    {
+      "path": "evidence/original_nyu/qwen32_lora_smoke_v6.py",
+      "sha256": "6a7158deb9f5f3f18a3b994c7578a6febc1f61fa57c6097236a339d50ec95a51"
+    },
+    {
+      "path": "evidence/original_nyu/qwen32_lora_training/run_20261202T163443087478Z/adapter/adapter_config.json",
+      "sha256": "12899aaaa6bf4500a5452d48cc04afb466d10e43f9f0210651e7177213bc6f7c"
+    },
+    {
+      "path": "evidence/original_nyu/qwen32_lora_training/run_20261202T163443087478Z/adapter/tokenizer.json",
+      "sha256": "3fd169731d2cbde95e10bf356d66d5997fd885dd8dbb6fb4684da3f23b2585d8"
+    },
+    {
+      "path": "evidence/original_nyu/qwen32_lora_training/run_20261202T163443087478Z/adapter/tokenizer_config.json",
+      "sha256": "ff4958af4dac9e7846315dbef06a3c3d0c94cb89ee4a6a454d673c2506003b92"
+    },
+    {
+      "path": "evidence/original_nyu/qwen32_lora_training/run_20261202T163443087478Z/adapter_epoch_1/adapter_config.json",
+      "sha256": "12899aaaa6bf4500a5452d48cc04afb466d10e43f9f0210651e7177213bc6f7c"
+    },
+    {
+      "path": "evidence/original_nyu/qwen32_lora_training/run_20261202T163443087478Z/adapter_epoch_2/adapter_config.json",
+      "sha256": "12899aaaa6bf4500a5452d48cc04afb466d10e43f9f0210651e7177213bc6f7c"
+    },
+    {
+      "path": "evidence/original_nyu/qwen32_lora_training/run_20261202T163443087478Z/after_audit.jsonl",
+      "sha256": "8e8dbcd69f5a529f48f5829b9649bc41774c26c5a5d63669ca171b93aa4ff255"
+    },
+    {
+      "path": "evidence/original_nyu/qwen32_lora_training/run_20261202T163443087478Z/before_audit.jsonl",
+      "sha256": "471dfe5fb8f72a6aebdc30867f953253011031400e404db852ef61e219f0b5b2"
+    },
+    {
+      "path": "evidence/original_nyu/qwen32_lora_training/run_20261202T163443087478Z/before_summary.json",
+      "sha256": "c15edba5f9e3d0fda037cac033859e72104e55b55bb1ee7bce9c3cc8304f1f9f"
+    },
+    {
+      "path": "evidence/original_nyu/qwen32_lora_training/run_20261202T163443087478Z/config.json",
+      "sha256": "1793937c96574f97c9578640bbd67b4a3c9a1d88ceb36575f55c89618361d596"
+    },
+    {
+      "path": "evidence/original_nyu/qwen32_lora_training/run_20261202T163443087478Z/summary.json",
+      "sha256": "0c5cdd8d9644fa32eb0b1d9d5729963d9c546d723983318ba978ceeb2e6b28fe"
+    },
+    {
+      "path": "evidence/original_nyu/qwen32_lora_training/run_20261202T163443087478Z/training_selection.json",
+      "sha256": "1b95c3e115ade486b2c1a2a3271f897b005a5b7d790a37d0e634dfcb8033d16f"
+    },
+    {
+      "path": "evidence/original_nyu/qwen32_node4694_constraints.txt",
+      "sha256": "ff07107c50cca8e1e1a3424a241ddecff556b3e2866096985e9faa0ffb400989"
+    },
+    {
+      "path": "evidence/original_nyu/qwen_prompt_experiment/compare_reserved.py",
+      "sha256": "d7bf952a5cc00d9ec146377191e372f434dcae632838f3e7a713aea2c4115a74"
+    },
+    {
+      "path": "evidence/original_nyu/qwen_prompt_experiment/comparison_test_audit_20261130T175714179031Z.jsonl",
+      "sha256": "0eb1ed5dd0177e810d75b01273cfbb06dc93f2a6834658420091772066b481ca"
+    },
+    {
+      "path": "evidence/original_nyu/qwen_prompt_experiment/comparison_test_config_20261130T175714179031Z.json",
+      "sha256": "d5135e4510b7d2d62a88f57feff6b9f87483b270a10e3879dfd48c97902783f9"
+    },
+    {
+      "path": "evidence/original_nyu/qwen_prompt_experiment/comparison_test_summary_20261130T175714179031Z.json",
+      "sha256": "200c44608c9f7f40b14dec8ef5eb93f2a89e071a0461a686cd8261503924aa5c"
+    },
+    {
+      "path": "evidence/original_nyu/qwen_prompt_experiment/fewshot_examples.json",
+      "sha256": "667683f768700899e0b517133b0f1f1c186dfdaddc40ba882e0519555fbe1e37"
+    },
+    {
+      "path": "evidence/original_nyu/qwen_prompt_experiment/fewshot_test_audit_20261201T173855421630Z.jsonl",
+      "sha256": "5e136921d7c6e95203ef9108e2b3322ec5134e40fe8216c514e262193fd758a5"
+    },
+    {
+      "path": "evidence/original_nyu/qwen_prompt_experiment/fewshot_test_config_20261201T173805780053Z.json",
+      "sha256": "ac957c0dc8e4f65a7269f403cdddc77b8a6b5137008858a80708be7e45beab48"
+    },
+    {
+      "path": "evidence/original_nyu/qwen_prompt_experiment/fewshot_test_config_20261201T173855421630Z.json",
+      "sha256": "ac957c0dc8e4f65a7269f403cdddc77b8a6b5137008858a80708be7e45beab48"
+    },
+    {
+      "path": "evidence/original_nyu/qwen_prompt_experiment/fewshot_test_summary_20261201T173855421630Z.json",
+      "sha256": "f12068d5601b6fd199e2756ebb54c2679bad7d3ffdc69fd743ed0bf8cbba78f6"
+    },
+    {
+      "path": "evidence/original_nyu/qwen_prompt_experiment/prompt_test_audit_20261130T174350194238Z.jsonl",
+      "sha256": "0d9ee2224f807e57a124f71b955de89d3494185385ed87aa83e0b862e8a8ae3c"
+    },
+    {
+      "path": "evidence/original_nyu/qwen_prompt_experiment/prompt_test_audit_20261130T175250668892Z.jsonl",
+      "sha256": "bfb520bb863703c44a437460cdbe80c4dc9de496823564b9fe1095839c566906"
+    },
+    {
+      "path": "evidence/original_nyu/qwen_prompt_experiment/prompt_test_config_20261130T174350194238Z.json",
+      "sha256": "ed3bb204a25891d21d85ae9fde03ac1fc5571806fd618ff9579171b30013c87e"
+    },
+    {
+      "path": "evidence/original_nyu/qwen_prompt_experiment/prompt_test_config_20261130T175250668892Z.json",
+      "sha256": "0ef36e2d2e926c571f9116365f4f7422308bb2bee480408c7600b0756044b1ed"
+    },
+    {
+      "path": "evidence/original_nyu/qwen_prompt_experiment/prompt_test_summary_20261130T174350194238Z.json",
+      "sha256": "adfe8fac50cd87ce721711c7d39fda64e7f1d72b9e312f7a036026bcc2159a4b"
+    },
+    {
+      "path": "evidence/original_nyu/qwen_prompt_experiment/prompt_test_summary_20261130T175250668892Z.json",
+      "sha256": "7376d9cca75447f61a21337eef72a2de684832b2f209a37e28860b2645a572e2"
+    },
+    {
+      "path": "evidence/original_nyu/qwen_prompt_experiment/split_manifest.json",
+      "sha256": "07791e2b1630522780e1c1b6406b61e0d63360f9619deca955964fc33c45d3c1"
+    },
+    {
+      "path": "evidence/original_nyu/qwen_prompt_experiment/test_fewshot.py",
+      "sha256": "fda2feb342909b3ccb867360a1ea51c5434d19d6e66a76d3f7a55b5678b2a648"
+    },
+    {
+      "path": "evidence/original_nyu/qwen_prompt_experiment/test_prompts.py",
+      "sha256": "bcfef54d9c91a1567a54a12370d33dca8c47daf649c52ad266c017dc03829a48"
+    },
+    {
+      "path": "evidence/original_nyu/qwen_prompt_experiment/test_prompts_v2.py",
+      "sha256": "030a251295bc6f81f83a12169070eeecf1efcd6dbcccc58356633a7d6ad1cb20"
+    },
+    {
+      "path": "evidence/original_nyu/serve_trained_qwen32.py",
+      "sha256": "a2102e991378ea0fc0d16d3aec6bf9362446f34e416000b052f263aea10b55b8"
+    },
+    {
+      "path": "evidence/original_nyu/train_qwen32_lora.py",
+      "sha256": "c40706fbd17b52f5b06d597b9e89900d907dbdd26a2e69d640d2886586ccced5"
+    },
+    {
+      "path": "evidence/original_nyu/trained-service-454.log",
+      "sha256": "3b040a4001db93f0b092d3c6fd9e311651c852e89f30112679574f4e95279f1a"
     },
     {
       "path": "evidence/qwen32_epoch1/after_audit.jsonl",
