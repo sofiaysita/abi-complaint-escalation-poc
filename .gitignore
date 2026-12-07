@@ -1,0 +1,17 @@
+# Credentials and local records
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.sqlite*
+*.db
+__pycache__/
+.venv/
+venv/
+# Source data and model weights are supplied separately
+*.safetensors
+*.bin
+*.pt
+*.pth
+.cache/
